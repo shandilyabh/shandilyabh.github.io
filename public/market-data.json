@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 14:00:01",
+  "last_updated": "2026-12-04 21:56:22",
   "tickers": {
     "^NSEI": {
       "price": 25698.9,
@@ -8,39 +8,39 @@
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7405.98,
-      "change": 3.47,
-      "percent_change": 0.05,
+      "price": 7297.07,
+      "change": -109.34,
+      "percent_change": -1.48,
       "currency": "USD"
     },
     "^FTSE": {
-      "price": 11014.01,
-      "change": 83.15,
-      "percent_change": 0.76,
+      "price": 10976.26,
+      "change": 45.4,
+      "percent_change": 0.42,
       "currency": "GBP"
     },
     "INR=X": {
-      "price": 92.97,
-      "change": 0.1,
-      "percent_change": 0.1,
+      "price": 92.96,
+      "change": 0.09,
+      "percent_change": 0.09,
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 51795.69,
-      "change": -961.85,
-      "percent_change": -1.82,
+      "price": 47808.69,
+      "change": -4948.85,
+      "percent_change": -9.38,
       "currency": "USD"
     },
     "CL=F": {
-      "price": 82.26,
-      "change": -1.31,
-      "percent_change": -1.57,
+      "price": 83.03,
+      "change": -0.54,
+      "percent_change": -0.65,
       "currency": "USD"
     },
     "GC=F": {
-      "price": 3730.5,
-      "change": 32.9,
-      "percent_change": 0.89,
+      "price": 3817.5,
+      "change": 119.9,
+      "percent_change": 3.24,
       "currency": "USD"
     }
   },
@@ -949,10 +949,6 @@
       {
         "time": "2026-12-03",
         "value": 25648.5
-      },
-      {
-        "time": "2026-12-04",
-        "value": 25698.900390625
       }
     ],
     "^GSPC": [
@@ -1883,6 +1879,10 @@
       {
         "time": "2026-12-03",
         "value": 7405.97998046875
+      },
+      {
+        "time": "2026-12-04",
+        "value": 7297.06982421875
       }
     ],
     "^FTSE": [
@@ -2828,7 +2828,7 @@
       },
       {
         "time": "2026-12-04",
-        "value": 11014.0703125
+        "value": 10976.259765625
       }
     ]
   },
