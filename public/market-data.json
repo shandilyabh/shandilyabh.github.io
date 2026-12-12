@@ -1,46 +1,46 @@
 {
-  "last_updated": "2026-12-11 07:56:29",
+  "last_updated": "2026-12-12 01:15:42",
   "tickers": {
     "^NSEI": {
-      "price": 25882.55,
-      "change": 160.1,
-      "percent_change": 0.62,
+      "price": 25921.8,
+      "change": 199.35,
+      "percent_change": 0.78,
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7046.57,
-      "change": -210.88,
-      "percent_change": -2.91,
+      "price": 7066.17,
+      "change": 20.38,
+      "percent_change": 0.29,
       "currency": "USD"
     },
     "^FTSE": {
-      "price": 10877.3,
-      "change": -107.76,
-      "percent_change": -0.98,
+      "price": 10790.92,
+      "change": -85.81,
+      "percent_change": -0.79,
       "currency": "GBP"
     },
     "INR=X": {
-      "price": 92.37,
-      "change": -0.29,
-      "percent_change": -0.31,
+      "price": 92.75,
+      "change": 0.09,
+      "percent_change": 0.1,
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 46233.03,
-      "change": -633.94,
-      "percent_change": -1.35,
+      "price": 47221.04,
+      "change": 287.83,
+      "percent_change": 0.61,
       "currency": "USD"
     },
     "CL=F": {
-      "price": 78.7,
-      "change": -1.41,
-      "percent_change": -1.76,
+      "price": 76.95,
+      "change": -2.86,
+      "percent_change": -3.58,
       "currency": "USD"
     },
     "GC=F": {
-      "price": 3711.1,
-      "change": 40.0,
-      "percent_change": 1.09,
+      "price": 3753.4,
+      "change": 80.9,
+      "percent_change": 2.2,
       "currency": "USD"
     }
   },
@@ -969,10 +969,6 @@
       {
         "time": "2026-12-10",
         "value": 25719.44921875
-      },
-      {
-        "time": "2026-12-11",
-        "value": 25882.05078125
       }
     ],
     "^GSPC": [
@@ -1923,6 +1919,10 @@
       {
         "time": "2026-12-10",
         "value": 7046.56982421875
+      },
+      {
+        "time": "2026-12-11",
+        "value": 7066.169921875
       }
     ],
     "^FTSE": [
@@ -3592,6 +3592,11 @@
           },
           {
             "date": "2026-12-05",
+            "level": 0,
+            "count": 0
+          },
+          {
+            "date": "2026-12-12",
             "level": 0,
             "count": 0
           }
