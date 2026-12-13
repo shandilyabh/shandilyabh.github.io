@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 16:33:41",
+  "last_updated": "2026-12-13 06:45:06",
   "tickers": {
     "^NSEI": {
       "price": 25921.8,
@@ -26,9 +26,9 @@
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 48165.21,
-      "change": 1231.19,
-      "percent_change": 2.62,
+      "price": 48489.55,
+      "change": 883.06,
+      "percent_change": 1.85,
       "currency": "USD"
     },
     "CL=F": {
@@ -2911,26 +2911,6 @@
       {
         "contributionDays": [
           {
-            "date": "2026-07-30",
-            "level": 0,
-            "count": 0
-          },
-          {
-            "date": "2026-08-06",
-            "level": 0,
-            "count": 0
-          },
-          {
-            "date": "2026-08-13",
-            "level": 0,
-            "count": 0
-          },
-          {
-            "date": "2026-08-20",
-            "level": 0,
-            "count": 0
-          },
-          {
             "date": "2026-08-27",
             "level": 0,
             "count": 0
@@ -2944,11 +2924,7 @@
             "date": "2026-09-10",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-09-17",
             "level": 0,
@@ -2968,7 +2944,11 @@
             "date": "2026-10-08",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-10-15",
             "level": 0,
@@ -2983,11 +2963,7 @@
             "date": "2026-10-29",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-11-05",
             "level": 0,
@@ -3007,7 +2983,11 @@
             "date": "2026-11-26",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-12-03",
             "level": 0,
@@ -3018,15 +2998,6 @@
             "level": 0,
             "count": 0
           },
-          {
-            "date": "2025-12-12",
-            "level": 0,
-            "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
           {
             "date": "2025-12-19",
             "level": 0,
@@ -3051,7 +3022,11 @@
             "date": "2026-01-16",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-01-23",
             "level": 0,
@@ -3061,11 +3036,7 @@
             "date": "2026-01-30",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-02-06",
             "level": 0,
@@ -3090,7 +3061,11 @@
             "date": "2026-03-06",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-03-13",
             "level": 1,
@@ -3100,11 +3075,7 @@
             "date": "2026-03-20",
             "level": 2,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-03-27",
             "level": 0,
@@ -3129,7 +3100,11 @@
             "date": "2026-04-24",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-05-01",
             "level": 0,
@@ -3139,11 +3114,7 @@
             "date": "2026-05-08",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-05-15",
             "level": 0,
@@ -3168,7 +3139,11 @@
             "date": "2026-06-12",
             "level": 2,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-06-19",
             "level": 0,
@@ -3178,11 +3153,7 @@
             "date": "2026-06-26",
             "level": 1,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-07-03",
             "level": 1,
@@ -3207,7 +3178,11 @@
             "date": "2026-07-31",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-08-07",
             "level": 0,
@@ -3217,11 +3192,7 @@
             "date": "2026-08-14",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-08-21",
             "level": 0,
@@ -3246,7 +3217,11 @@
             "date": "2026-09-18",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-09-25",
             "level": 0,
@@ -3256,11 +3231,7 @@
             "date": "2026-10-02",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-10-09",
             "level": 0,
@@ -3285,7 +3256,11 @@
             "date": "2026-11-06",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-11-13",
             "level": 0,
@@ -3295,11 +3270,7 @@
             "date": "2026-11-20",
             "level": 0,
             "count": 0
-          }
-        ]
-      },
-      {
-        "contributionDays": [
+          },
           {
             "date": "2026-11-27",
             "level": 0,
@@ -3316,11 +3287,6 @@
             "count": 0
           },
           {
-            "date": "2025-12-13",
-            "level": 0,
-            "count": 0
-          },
-          {
             "date": "2025-12-20",
             "level": 0,
             "count": 0
@@ -3329,16 +3295,16 @@
             "date": "2025-12-27",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-01-03",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-01-03",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-01-10",
             "level": 0,
@@ -3368,16 +3334,16 @@
             "date": "2026-02-14",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-02-21",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-02-21",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-02-28",
             "level": 1,
@@ -3407,16 +3373,16 @@
             "date": "2026-04-04",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-04-11",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-04-11",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-04-18",
             "level": 0,
@@ -3446,16 +3412,16 @@
             "date": "2026-05-23",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-05-30",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-05-30",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-06-06",
             "level": 0,
@@ -3485,16 +3451,16 @@
             "date": "2026-07-11",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-07-18",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-07-18",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-07-25",
             "level": 0,
@@ -3524,16 +3490,16 @@
             "date": "2026-08-29",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-09-05",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-09-05",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-09-12",
             "level": 0,
@@ -3563,16 +3529,16 @@
             "date": "2026-10-17",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-10-24",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-10-24",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-10-31",
             "level": 0,
@@ -3602,7 +3568,11 @@
             "date": "2026-12-05",
             "level": 0,
             "count": 0
-          },
+          }
+        ]
+      },
+      {
+        "contributionDays": [
           {
             "date": "2026-12-12",
             "level": 0,
