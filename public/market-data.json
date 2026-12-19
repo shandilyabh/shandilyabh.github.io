@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 04:01:31",
+  "last_updated": "2026-12-19 10:28:19",
   "tickers": {
     "^NSEI": {
       "price": 25728.55,
@@ -26,21 +26,21 @@
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 46928.88,
-      "change": 1150.21,
-      "percent_change": 2.51,
+      "price": 46861.58,
+      "change": 1162.51,
+      "percent_change": 2.54,
       "currency": "USD"
     },
     "CL=F": {
-      "price": 81.05,
-      "change": 0.48,
-      "percent_change": 0.6,
+      "price": 81.25,
+      "change": 0.68,
+      "percent_change": 0.84,
       "currency": "USD"
     },
     "GC=F": {
-      "price": 3675.1,
-      "change": -15.7,
-      "percent_change": -0.43,
+      "price": 3677.9,
+      "change": -12.9,
+      "percent_change": -0.35,
       "currency": "USD"
     }
   },
