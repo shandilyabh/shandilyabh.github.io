@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 12:02:30",
+  "last_updated": "2026-12-23 19:27:48",
   "tickers": {
     "^NSEI": {
       "price": 25526.0,
@@ -8,39 +8,39 @@
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7318.07,
-      "change": -30.47,
-      "percent_change": -0.41,
+      "price": 7357.12,
+      "change": 41.24,
+      "percent_change": 0.56,
       "currency": "USD"
     },
     "^FTSE": {
-      "price": 10900.25,
-      "change": 99.69,
-      "percent_change": 0.92,
+      "price": 10907.42,
+      "change": 106.86,
+      "percent_change": 0.99,
       "currency": "GBP"
     },
     "INR=X": {
-      "price": 92.85,
-      "change": 0.07,
-      "percent_change": 0.07,
+      "price": 92.83,
+      "change": 0.06,
+      "percent_change": 0.06,
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 47149.01,
-      "change": -822.74,
-      "percent_change": -1.72,
+      "price": 47006.61,
+      "change": -965.14,
+      "percent_change": -2.01,
       "currency": "USD"
     },
     "CL=F": {
-      "price": 81.69,
-      "change": -2.12,
-      "percent_change": -2.53,
+      "price": 80.75,
+      "change": -3.06,
+      "percent_change": -3.65,
       "currency": "USD"
     },
     "GC=F": {
-      "price": 3617.6,
-      "change": 19.8,
-      "percent_change": 0.55,
+      "price": 3619.8,
+      "change": 22.0,
+      "percent_change": 0.61,
       "currency": "USD"
     }
   },
@@ -997,10 +997,6 @@
       {
         "time": "2026-12-21",
         "value": 25562.55078125
-      },
-      {
-        "time": "2026-12-23",
-        "value": 25526.0
       }
     ],
     "^GSPC": [
@@ -1981,8 +1977,8 @@
         "value": 7349.16015625
       },
       {
-        "time": "2026-12-22",
-        "value": NaN
+        "time": "2026-12-23",
+        "value": 7357.1201171875
       }
     ],
     "^FTSE": [
@@ -2976,7 +2972,7 @@
       },
       {
         "time": "2026-12-23",
-        "value": 10900.2802734375
+        "value": 10907.419921875
       }
     ]
   },
