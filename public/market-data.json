@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 15:48:06",
+  "last_updated": "2026-12-30 21:49:27",
   "tickers": {
     "^NSEI": {
       "price": 25078.65,
@@ -8,15 +8,15 @@
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7367.83,
-      "change": -25.55,
-      "percent_change": -0.35,
+      "price": 7331.44,
+      "change": -61.94,
+      "percent_change": -0.84,
       "currency": "USD"
     },
     "^FTSE": {
-      "price": 10950.2,
-      "change": 4.27,
-      "percent_change": 0.04,
+      "price": 10948.63,
+      "change": 2.7,
+      "percent_change": 0.02,
       "currency": "GBP"
     },
     "INR=X": {
@@ -26,21 +26,9 @@
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 48849.84,
-      "change": 820.58,
-      "percent_change": 1.71,
-      "currency": "USD"
-    },
-    "CL=F": {
-      "price": 76.87,
-      "change": -1.13,
-      "percent_change": -1.45,
-      "currency": "USD"
-    },
-    "GC=F": {
-      "price": 3551.5,
-      "change": -14.1,
-      "percent_change": -0.4,
+      "price": 48978.67,
+      "change": 949.42,
+      "percent_change": 1.98,
       "currency": "USD"
     }
   },
@@ -1017,10 +1005,6 @@
       {
         "time": "2026-12-29",
         "value": 25274.849609375
-      },
-      {
-        "time": "2026-12-30",
-        "value": 25078.650390625
       }
     ],
     "^GSPC": [
@@ -2022,7 +2006,7 @@
       },
       {
         "time": "2026-12-30",
-        "value": 7367.68994140625
+        "value": 7331.43994140625
       }
     ],
     "^FTSE": [
@@ -3032,7 +3016,7 @@
       },
       {
         "time": "2026-12-30",
-        "value": 10950.08984375
+        "value": 10948.6298828125
       }
     ]
   },
