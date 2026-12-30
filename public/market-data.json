@@ -1,46 +1,46 @@
 {
-  "last_updated": "2026-12-30 07:38:59",
+  "last_updated": "2026-12-30 15:48:06",
   "tickers": {
     "^NSEI": {
-      "price": 25133.5,
-      "change": -89.8,
-      "percent_change": -0.36,
+      "price": 25078.65,
+      "change": -144.65,
+      "percent_change": -0.57,
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7393.4,
-      "change": -25.82,
+      "price": 7367.83,
+      "change": -25.55,
       "percent_change": -0.35,
       "currency": "USD"
     },
     "^FTSE": {
-      "price": 10945.5,
-      "change": -0.82,
-      "percent_change": -0.01,
+      "price": 10950.2,
+      "change": 4.27,
+      "percent_change": 0.04,
       "currency": "GBP"
     },
     "INR=X": {
-      "price": 93.64,
-      "change": 0.07,
-      "percent_change": 0.08,
+      "price": 93.68,
+      "change": 0.11,
+      "percent_change": 0.12,
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 48572.81,
-      "change": 543.55,
-      "percent_change": 1.13,
+      "price": 48849.84,
+      "change": 820.58,
+      "percent_change": 1.71,
       "currency": "USD"
     },
     "CL=F": {
-      "price": 78.06,
-      "change": 0.06,
-      "percent_change": 0.08,
+      "price": 76.87,
+      "change": -1.13,
+      "percent_change": -1.45,
       "currency": "USD"
     },
     "GC=F": {
-      "price": 3571.4,
-      "change": 5.8,
-      "percent_change": 0.16,
+      "price": 3551.5,
+      "change": -14.1,
+      "percent_change": -0.4,
       "currency": "USD"
     }
   },
@@ -1020,7 +1020,7 @@
       },
       {
         "time": "2026-12-30",
-        "value": 25134.099609375
+        "value": 25078.650390625
       }
     ],
     "^GSPC": [
@@ -2019,6 +2019,10 @@
       {
         "time": "2026-12-29",
         "value": 7393.39990234375
+      },
+      {
+        "time": "2026-12-30",
+        "value": 7367.68994140625
       }
     ],
     "^FTSE": [
@@ -3025,6 +3029,10 @@
       {
         "time": "2026-12-29",
         "value": 10945.5
+      },
+      {
+        "time": "2026-12-30",
+        "value": 10950.08984375
       }
     ]
   },
