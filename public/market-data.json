@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 18:25:51",
+  "last_updated": "2026-12-31 23:59:57",
   "tickers": {
     "^NSEI": {
       "price": 25309.9,
@@ -8,9 +8,9 @@
       "currency": "INR"
     },
     "^GSPC": {
-      "price": 7232.36,
-      "change": -99.16,
-      "percent_change": -1.35,
+      "price": 7265.61,
+      "change": -65.91,
+      "percent_change": -0.9,
       "currency": "USD"
     },
     "^FTSE": {
@@ -26,9 +26,9 @@
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 49057.57,
-      "change": -890.37,
-      "percent_change": -1.78,
+      "price": 49323.93,
+      "change": -624.01,
+      "percent_change": -1.25,
       "currency": "USD"
     }
   },
@@ -1009,10 +1009,6 @@
       {
         "time": "2026-12-30",
         "value": 25078.650390625
-      },
-      {
-        "time": "2026-12-31",
-        "value": 25309.900390625
       }
     ],
     "^GSPC": [
@@ -2018,7 +2014,7 @@
       },
       {
         "time": "2026-12-31",
-        "value": 7232.35986328125
+        "value": 7265.60986328125
       }
     ],
     "^FTSE": [
@@ -3451,6 +3447,11 @@
             "count": 0
           },
           {
+            "date": "2027-01-01",
+            "level": 0,
+            "count": 0
+          },
+          {
             "date": "2026-01-03",
             "level": 0,
             "count": 0
@@ -3469,16 +3470,16 @@
             "date": "2026-01-24",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-01-31",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-01-31",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-02-07",
             "level": 0,
@@ -3508,16 +3509,16 @@
             "date": "2026-03-14",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-03-21",
-            "level": 2,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-03-21",
+            "level": 2,
+            "count": 0
+          },
           {
             "date": "2026-03-28",
             "level": 0,
@@ -3547,16 +3548,16 @@
             "date": "2026-05-02",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-05-09",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-05-09",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-05-16",
             "level": 0,
@@ -3586,16 +3587,16 @@
             "date": "2026-06-20",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-06-27",
-            "level": 1,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-06-27",
+            "level": 1,
+            "count": 0
+          },
           {
             "date": "2026-07-04",
             "level": 0,
@@ -3625,16 +3626,16 @@
             "date": "2026-08-08",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-08-15",
-            "level": 1,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-08-15",
+            "level": 1,
+            "count": 0
+          },
           {
             "date": "2026-08-22",
             "level": 0,
@@ -3664,16 +3665,16 @@
             "date": "2026-09-26",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-10-03",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-10-03",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-10-10",
             "level": 0,
@@ -3703,16 +3704,16 @@
             "date": "2026-11-14",
             "level": 0,
             "count": 0
-          },
-          {
-            "date": "2026-11-21",
-            "level": 0,
-            "count": 0
           }
         ]
       },
       {
         "contributionDays": [
+          {
+            "date": "2026-11-21",
+            "level": 0,
+            "count": 0
+          },
           {
             "date": "2026-11-28",
             "level": 0,
