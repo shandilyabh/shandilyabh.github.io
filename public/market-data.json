@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 02:34:03",
+  "last_updated": "2027-01-02 09:56:15",
   "tickers": {
     "^NSEI": {
       "price": 25275.5,
@@ -20,15 +20,15 @@
       "currency": "GBP"
     },
     "INR=X": {
-      "price": 93.56,
+      "price": 93.55,
       "change": -0.03,
       "percent_change": -0.03,
       "currency": "INR"
     },
     "BTC-USD": {
-      "price": 47213.83,
-      "change": -108.23,
-      "percent_change": -0.23,
+      "price": 46922.84,
+      "change": -399.22,
+      "percent_change": -0.84,
       "currency": "USD"
     }
   },
